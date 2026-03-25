@@ -1,3 +1,4 @@
+//Creamos un array donde cada objeto representa una imagen
 const images = [
   { title: "Mona Lisa", artist: "Leonardo da Vinci", date: 1503 },
   { title: "The Last Supper", artist: "Leonardo da Vinci", date: 1495 },
@@ -11,7 +12,9 @@ const images = [
   { title: "The Creation of Adam", artist: "Michelangelo", date: 1512 }
 ];
  
-// Mostrar en consola
+// Aquí ocupamos un forEach para poder recorrer el array y por cada objeto mostramos sus propiedades en consola.
 images.forEach(img => {
   console.log(`Title: ${img.title}, Artist: ${img.artist}, Date: ${img.date}`);
 });
+
+//En pocas palabras cree un array de objetos para que cada imagen estuviera representada. Luego utilice un forEach para poder recorrer el array y que se pudiera mostrar cada objeto en la consola
